@@ -8,6 +8,16 @@ https://mathematics.nullobject.systems
 
 How does the organization of information determine what can be known, recovered, or computed from it? What changes when the same information is arranged differently, encountered in a different order, or subjected to a different question?
 
+Consider a reversible binary chain. An observer is given its initial configuration one bit at a time and asked to predict the value of a particular cell at a specified future time.
+
+Under one rule, reading the configuration in spatial order requires only a single bit of working memory. Reading the even positions first requires retaining an entire table of possible answers, because the information that determines which entry will be needed has yet to arrive. Reading the odd positions first requires only enough memory to identify that entry.
+
+The initial configuration, the dynamics, and the requested prediction remain unchanged. What changes is the order in which information becomes available, and with it the memory required to answer the question.
+
+In one order, an observer can let go of what another order makes it remember.
+
+This is one of the phenomena investigated by The Morphology of Information. [Derivation and observer model](research/reversible-chains/README.md).
+
 A system may contain sufficient information to determine an answer while recovering that answer requires considerable computational work. Two representations of the same population may preserve every individual element while radically altering the relations through which those elements become accessible. An observer may be able to discard information once a question is specified, yet be required to retain it if the question arrives later.
 
 The Morphology of Information investigates these distinctions through combinatorics, reversible dynamical systems, information theory, computational complexity, and aesthetic experimentation.
@@ -191,6 +201,8 @@ Mathematical derivations, software, computational investigations, and internal p
 Codex is credited for the mathematical derivations and software in the original temporal-window and symbolic-determinant investigations, and for subsequent derivations, implementations, design realization, and internal audits where specified. The original temporal-window session was referred to as Astra. Its available technical and procedural provenance is preserved in the discovery record.
 
 Agent 404 is credited for the independent computational checks documented in the relevant investigations. Those contributions retain their original scope.
+
+Devendra is credited for the conceptual and editorial contribution of foregrounding the reversible-chain example in this README, and for the formulation that in one order an observer can let go of what another order makes it remember.
 
 The methodology incorporates Proof Craft as a source for mathematical proof review, including its distinction between correctness and exposition. Consulted versions are recorded in the corresponding research entries.
 
